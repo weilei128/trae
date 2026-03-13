@@ -1,0 +1,4 @@
+username,password,isAdmin
+admin,admin123,true
+user1,user123,false
+user2,user123,false
